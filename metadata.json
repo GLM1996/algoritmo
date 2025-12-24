@@ -1,0 +1,8 @@
+{
+  "name": "Algoritmo - Financial OS",
+  "description": "A modern, clean financial management platform with a 3D liquid glass aesthetic, helping businesses automate cash flow, invoicing, and financing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
